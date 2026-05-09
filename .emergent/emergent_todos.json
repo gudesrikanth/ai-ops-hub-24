@@ -1,0 +1,42 @@
+[
+  {
+    "content": "Create shared useStreamingChat hook + MessageList component (reduces complexity in 3 pages)",
+    "status": "in_progress"
+  },
+  {
+    "content": "Fix src/lib/auth.js: wrap callbacks with useCallback deps + add error logging",
+    "status": "pending"
+  },
+  {
+    "content": "Fix src/lib/api.js: log JSON parse failures instead of silent catch",
+    "status": "pending"
+  },
+  {
+    "content": "Refactor CodingPage, DocumentsPage, AIOpsPage to use shared hook + components",
+    "status": "pending"
+  },
+  {
+    "content": "Fix Dashboard, Observability, Threads, Settings pages: deps + empty catches + stable keys",
+    "status": "pending"
+  },
+  {
+    "content": "Replace index keys with stable IDs across all pages",
+    "status": "pending"
+  },
+  {
+    "content": "Extract inline chart props in Observability + animation props in Login (perf)",
+    "status": "pending"
+  },
+  {
+    "content": "Add type hints to backend db.py and server.py",
+    "status": "pending"
+  },
+  {
+    "content": "Refactor backend aiops.py to extract helpers (reduce complexity)",
+    "status": "pending"
+  },
+  {
+    "content": "Lint pass + restart frontend + smoke test",
+    "status": "pending"
+  }
+]

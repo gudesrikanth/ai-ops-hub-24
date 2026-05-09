@@ -1,0 +1,4 @@
+/* App-level overrides – keep minimal; main styling lives in index.css */
+.App {
+    min-height: 100dvh;
+}
